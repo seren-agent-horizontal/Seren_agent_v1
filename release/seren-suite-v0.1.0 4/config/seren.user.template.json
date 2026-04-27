@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "new-seren-wiki-mcp": {
+      "command": "node",
+      "args": [
+        "__INSTALL_ROOT__/apps/new-seren-wiki-mcp/dist/apps/mcp-server/src/index.js"
+      ],
+      "env": {
+        "SEREN_INHERIT_MODEL_RUNTIME": "true",
+        "SEREN_WIKI_ROOT": "__INSTALL_ROOT__/data/my-wiki/wiki",
+        "SEREN_RAW_ROOT": "__INSTALL_ROOT__/data/my-wiki/raw",
+        "SEREN_EMBEDDING_MODE": "auto"
+      }
+    }
+  }
+}

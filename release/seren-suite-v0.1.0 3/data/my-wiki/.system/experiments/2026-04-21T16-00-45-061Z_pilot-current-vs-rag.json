@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-04-21T16:00:45.065Z",
+  "results": [
+    {
+      "id": "reframe",
+      "question": "How should the product be reframed for international trade users, and what workflows should the UI revolve around?",
+      "rag_chunks": [
+        {
+          "source": "wiki/syntheses/2026-04-20_international-trade-product-system.md",
+          "title": "International Trade Product System Adjustment / Conclusion",
+          "score": 10.8225
+        },
+        {
+          "source": "wiki/log.md",
+          "title": "Log / [2026-04-20] update | international trade product direction",
+          "score": 10.1202
+        },
+        {
+          "source": "wiki/syntheses/2026-04-20_international-trade-product-system.md",
+          "title": "International Trade Product System Adjustment / Question",
+          "score": 9.5426
+        },
+        {
+          "source": "wiki/syntheses/2026-04-20_international-trade-product-system.md",
+          "title": "International Trade Product System Adjustment / Evidence Used",
+          "score": 9.1508
+        }
+      ],
+      "current_mode": {
+        "answer": "The product should be reframed as an international trade workspace built on top of the wiki, not as a generic agent console. Business users should see operational objects and business tasks, while the agent/wiki layer stays underneath as infrastructure. The framing should center on customer, quotation, order, document, compliance, and risk use cases, with a business-facing navigation model rather than internal agent mechanics.\n\nThe UI should revolve around the daily workflows highlighted in the wiki: customer and inquiry handling, product and quotation support, contract and trade-term review, order execution and shipment coordination, trade document consistency checks, payment/settlement and risk review, and market/country/compliance knowledge. The synthesis also recommends emphasizing inquiry understanding and quotation support, contract review, document checks across trade files, country and market guidance, and risk surfacing. A knowledge-network view connecting customers, products, countries, documents, and conclusions is also part of the intended UI direction.\n\nCitations: `wiki/overview.md`, `wiki/syntheses/2026-04-20_international-trade-product-system.md`",
+        "usage": {
+          "input_tokens": 44223,
+          "cached_input_tokens": 38656,
+          "output_tokens": 662,
+          "total_tokens": 44885,
+          "effective_tokens": 6229
+        }
+      },
+      "rag_mode": {
+        "answer": "The product should be reframed as an **international trade workspace built on top of the wiki**, not as a generic agent console. The wiki and agent should stay underneath as the operational substrate, while the user-facing product is organized around trade work.\n\nThe UI should revolve around these workflows: **customer, quotation, order, document, market, and risk**. The retrieved context also suggests this shift is meant to make the system easier for business users to navigate, though it notes the strategy is still not yet validated against real trade source files.\n\nCitations: `wiki/syntheses/2026-04-20_international-trade-product-system.md`, `wiki/log.md`",
+        "usage": {
+          "input_tokens": 12721,
+          "cached_input_tokens": 11008,
+          "output_tokens": 161,
+          "total_tokens": 12882,
+          "effective_tokens": 1874
+        }
+      }
+    },
+    {
+      "id": "provisional",
+      "question": "Why does the wiki say the current international-trade strategy is still provisional?",
+      "rag_chunks": [
+        {
+          "source": "wiki/syntheses/2026-04-20_transformer-meaning.md",
+          "title": "What \"Transformer\" Means / Conclusion",
+          "score": 6.715
+        },
+        {
+          "source": "wiki/maintenance/lint-reports/2026-04-19_full-wiki-lint.md",
+          "title": "Full Wiki Lint Report / Recommended Actions",
+          "score": 5.2221
+        },
+        {
+          "source": "wiki/log.md",
+          "title": "Log / [2026-04-20] update | international trade product direction",
+          "score": 5.1075
+        },
+        {
+          "source": "wiki/index.md",
+          "title": "Index / Syntheses",
+          "score": 4.6811
+        }
+      ],
+      "current_mode": {
+        "answer": "The wiki treats the current international-trade strategy as provisional for two main reasons.\n\nFirst, a core product decision is still unresolved: the “critical” open question is which narrow first MVP should lead, either inquiry/quotation support or document consistency checking. That means the strategy direction is set, but the initial execution focus is not finalized.\n\nSecond, the strategy is not yet grounded in real trade evidence. The synthesis says the repository still lacks raw trade materials, so the domain model is “strategic rather than evidence-backed from ingested operational sources.” It also notes the current knowledge structure is still generic and needs validation against actual usage.\n\nSo the wiki’s position is: the direction is clear, but it remains provisional until the MVP is narrowed and real trade materials are ingested to test the model.\n\nCitations: wiki/syntheses/2026-04-20_international-trade-product-system.md, wiki/open-questions.md",
+        "usage": {
+          "input_tokens": 44639,
+          "cached_input_tokens": 31104,
+          "output_tokens": 681,
+          "total_tokens": 45320,
+          "effective_tokens": 14216
+        }
+      },
+      "rag_mode": {
+        "answer": "The wiki says the current international-trade strategy is still provisional because it has not yet been grounded in real source material. The lint report says strategy pages should stay explicitly provisional until raw trade materials are ingested into `wiki/sources/`. The project log reinforces this by noting that no raw trade materials have been ingested yet, so the strategy has not been validated against real source files.\n\nCitations: wiki/maintenance/lint-reports/2026-04-19_full-wiki-lint.md, wiki/log.md",
+        "usage": {
+          "input_tokens": 12922,
+          "cached_input_tokens": 3456,
+          "output_tokens": 124,
+          "total_tokens": 13046,
+          "effective_tokens": 9590
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "seren-wiki-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "start:mcp": "node --enable-source-maps ./dist/apps/mcp-server/src/index.js",
+    "dev:mcp": "node --enable-source-maps ./dist/apps/mcp-server/src/index.js",
+    "runtime:info": "node --enable-source-maps ./dist/apps/mcp-server/src/cli.js runtime-info",
+    "query": "node --enable-source-maps ./dist/apps/mcp-server/src/cli.js query",
+    "inspect:plan": "node --enable-source-maps ./dist/apps/mcp-server/src/cli.js inspect-query-plan",
+    "inspect:graph": "node --enable-source-maps ./dist/apps/mcp-server/src/cli.js inspect-evidence-graph",
+    "reindex": "node --enable-source-maps ./dist/apps/mcp-server/src/cli.js reindex"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  }
+}

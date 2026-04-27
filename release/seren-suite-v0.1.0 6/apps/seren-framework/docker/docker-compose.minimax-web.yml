@@ -1,0 +1,12 @@
+services:
+  seren-minimax-web:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.minimax-web
+    image: seren-minimax-web:latest
+    env_file:
+      - ../.env
+    ports:
+      - "3000:3000"
+      - "3001:3001"
+    restart: unless-stopped

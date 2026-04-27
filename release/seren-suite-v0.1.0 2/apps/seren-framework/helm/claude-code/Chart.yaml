@@ -1,0 +1,20 @@
+apiVersion: v2
+name: seren
+description: |
+  Seren Web Terminal — self-hosted deployment.
+  Runs the Bun/Express PTY server that lets browser clients
+  connect to a real Seren CLI session over WebSockets.
+type: application
+version: 0.1.0
+appVersion: "latest"
+keywords:
+  - seren
+  - anthropic
+  - ai
+  - terminal
+  - pty
+home: https://github.com/anthropics/seren
+sources:
+  - https://github.com/anthropics/seren
+maintainers:
+  - name: Anthropic

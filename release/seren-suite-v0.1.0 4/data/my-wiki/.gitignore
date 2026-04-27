@@ -1,0 +1,8 @@
+.DS_Store
+.obsidian/workspace*.json
+.obsidian/workspace
+.obsidian/cache
+.trash/
+node_modules/
+.next/
+.system/tmp/

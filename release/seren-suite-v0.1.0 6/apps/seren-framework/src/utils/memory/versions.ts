@@ -1,0 +1,10 @@
+// Seren Commercial Build Marker: vendored and modified for the Seren commercial agent platform.
+import { findGitRoot } from '../git.js'
+
+// Note: This is used to check git repo status synchronously
+// Uses findGitRoot which walks the filesystem (no subprocess)
+// Prefer `dirIsInGitRepo()` for async checks
+export function projectIsInGitRepo(cwd: string): boolean {
+  return findGitRoot(cwd) !== null
+}
+

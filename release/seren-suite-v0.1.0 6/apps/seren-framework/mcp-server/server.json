@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nirholas/seren-explorer-mcp",
+  "title": "Seren Explorer MCP",
+  "description": "Explore the Seren CLI source — browse tools, commands, search code, and more.",
+  "repository": {
+    "url": "https://github.com/nirholas/seren",
+    "source": "github",
+    "subfolder": "mcp-server"
+  },
+  "version": "1.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "seren-explorer-mcp",
+      "version": "1.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "node"
+    }
+  ]
+}

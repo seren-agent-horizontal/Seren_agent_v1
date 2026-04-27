@@ -1,0 +1,45 @@
+Seren Suite v0.1.0 Requirements
+================================
+
+Mandatory runtime requirements
+------------------------------
+1. Node.js >= 20
+2. npm
+3. bun >= 1.1
+
+Supported operating systems
+---------------------------
+1. macOS Apple Silicon (arm64)
+2. macOS Intel (x64)
+3. Linux x64
+4. Linux arm64
+5. Windows x64
+
+Mandatory install permissions
+-----------------------------
+1. Permission to create files under the target install directory
+2. Permission to write/update the user's ~/.seren/.seren.json
+3. Permission to create a launcher:
+   - macOS / Linux: ~/.local/bin/seren-suite
+   - Windows: %LOCALAPPDATA%\\seren-suite\\bin\\seren-suite.cmd
+
+Recommended optional services
+-----------------------------
+1. Qdrant
+2. Neo4j
+
+Model runtime requirements
+--------------------------
+1. The custom Seren CLI provides the LLM runtime to new-seren-wiki-mcp
+2. Embedding mode priority:
+   - embedding API if available
+   - LLM fingerprint if only chat/completions is available
+   - lexical fallback otherwise
+
+Seeded data included in this package
+------------------------------------
+1. seren-framework source and dist
+2. new-seren-wiki-mcp source and dist
+3. my-wiki seeded knowledge base
+4. install / verify / uninstall scripts
+5. sanitized Seren MCP config template

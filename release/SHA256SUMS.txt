@@ -1,0 +1,5 @@
+8f315534b29ab3e7ecd9f6a02e8b27b83b75254e554c1a1f3abd51246baf2f31  ./seren-suite-v0.1.0-macos-arm64.tar.gz
+644779fc1d383608fdd9512e26da04c67c5fd9beb32cfec39130a6a02cb42d92  ./seren-suite-v0.1.0-macos-x64.tar.gz
+c0523f4ad01e3ae1cbd0deb0cab16a36b7cfc48b6fcebd1edd6f3f876c32b8f9  ./seren-suite-v0.1.0-linux-x64.tar.gz
+b2ccb95697d4dab05a4b5859d314582e5a312fa31d6abb85d3668e30b3c55e28  ./seren-suite-v0.1.0-linux-arm64.tar.gz
+6d48193510618536cda411f1e9b2fb30000d2385790daa71e3e469e1b6d0c5be  ./seren-suite-v0.1.0-windows-x64.zip

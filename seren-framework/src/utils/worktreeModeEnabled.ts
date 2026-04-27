@@ -1,0 +1,13 @@
+// Seren Commercial Build Marker: vendored and modified for the Seren commercial agent platform.
+/**
+ * Worktree mode is now unconditionally enabled for all users.
+ *
+ * Previously gated by GrowthBook flag 'tengu_worktree_mode', but the
+ * CACHED_MAY_BE_STALE pattern returns the default (false) on first launch
+ * before the cache is populated, silently swallowing --worktree.
+ * See .
+ */
+export function isWorktreeModeEnabled(): boolean {
+  return true
+}
+

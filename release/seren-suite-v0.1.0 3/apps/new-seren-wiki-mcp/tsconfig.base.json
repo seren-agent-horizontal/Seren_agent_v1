@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2022",
+      "DOM"
+    ],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "declaration": true,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "rootDir": "./",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": [
+      "node"
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@seren-wiki/shared/*": [
+        "packages/shared/src/*"
+      ],
+      "@seren-wiki/storage/*": [
+        "packages/storage/src/*"
+      ],
+      "@seren-wiki/knowledge-runtime/*": [
+        "packages/knowledge-runtime/src/*"
+      ],
+      "@seren-wiki/orchestrator/*": [
+        "packages/orchestrator/src/*"
+      ]
+    }
+  }
+}
